@@ -31,7 +31,7 @@ Vor jedem Commit `npm run build && npm run check` ausführen. Beides muss fehler
 
 - Ausrichtung: nur Nearshore. Zwei Modelle: Guided Team Extension und Project Delivery.
 - Zielgruppe: Softwarefirmen und IT-Abteilungen mit eigener fachlicher Leitung. Mittelstand ohne eigene IT wird auf arnold-it-consulting.com verwiesen. KI-Lösungen, Modernisierung und Betriebspakete gehören dorthin.
-- Serbien wird offen genannt. Das Partnerunternehmen wird nicht mit Namen genannt.
+- Hauptzeile der Startseite: „Deutsche Projektleitung. European Engineering.“ (Richards Wunsch, aus dem ersten Entwurf übernommen). Serbien wird direkt darunter im Vorspann und im Schaubild offen genannt. Das Partnerunternehmen wird nicht mit Namen genannt.
 - Richard erscheint nur im Impressum, ohne Foto. Die Projektleitung wird als Rolle beschrieben.
 - Keine rechtlichen Zusagen. Nie „rechtssicher“, „statusfest“ oder „garantiert“. Der Hinweis zur rechtlichen Einordnung steht einmal auf der Seite Team Extension und in den Ratgebern.
 - Referenzen stehen nicht auf der Website. Entwürfe liegen in `entwuerfe/referenzen.md`. Jedes Projekt erst nach ausdrücklicher Freigabe durch Richard einbauen, auch keine Andeutungen an anderer Stelle.
