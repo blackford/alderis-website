@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import { guides, deDate } from '../../site';
+---
+<Base title="Ratgeber zu Nearshore-Entwicklung | Alderis"
+  description="Ratgeber für Unternehmen, die mit Entwicklern im Ausland arbeiten wollen: Modelle im Vergleich, Vertragsfragen bei Freelancern, Datenschutz bei Teams in Serbien."
+  h1="Ratgeber" lede="Sachliche Antworten auf die Fragen, die vor einer Zusammenarbeit mit Entwicklern im Ausland zu klären sind. Mit Quellen und Stand.">
+  <section class="sec"><div class="wrap">
+    <ul class="list">
+      {guides.map((g) => <li><div><a href={g.href}>{g.title}</a><p class="meta">Stand: {deDate(g.date)}</p></div><p>{g.text}</p></li>)}
+    </ul>
+  </div></section>
+</Base>

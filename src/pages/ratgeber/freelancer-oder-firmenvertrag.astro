@@ -1,0 +1,53 @@
+---
+import Guide from '../../layouts/Guide.astro';
+const sources = [
+  ['§ 7a SGB IV: Feststellung des Erwerbsstatus', 'https://www.gesetze-im-internet.de/sgb_4/__7a.html'],
+  ['§ 7 SGB IV: Beschäftigung', 'https://www.gesetze-im-internet.de/sgb_4/__7.html'],
+  ['§ 3 SGB IV: Persönlicher und räumlicher Geltungsbereich', 'https://www.gesetze-im-internet.de/sgb_4/__3.html'],
+  ['Deutsche Rentenversicherung: Statusfeststellungsverfahren im Expertenlexikon', 'https://www.deutsche-rentenversicherung.de/DRV/DE/Experten/Arbeitgeber-und-Steuerberater/summa-summarum/Lexikon/S/statusfeststellungsverfahren_im_expertenlexikon.html'],
+  ['Bundesagentur für Arbeit: Merkblatt zur Abgrenzung von Arbeitnehmerüberlassung, Werk- und Dienstvertrag', 'https://www.arbeitsagentur.de/datei/merkblatt-abgrenzung-zwischen-arbeitnehmerueberlassung-einsatz-arbeitnehmern_ba029700.pdf'],
+];
+---
+<Guide title="Freelancer einzeln beauftragen oder Firmenvertrag | Alderis"
+  description="Was die Rentenversicherung bei externen Entwicklern prüft, warum Weisungen und Eingliederung zählen und was ein Vertrag mit einem Unternehmen daran ändert."
+  h1="Freelancer einzeln beauftragen oder Firmenvertrag"
+  lede="Wer externe Entwickler wie eigene Mitarbeiter führt, riskiert, dass sie rechtlich als Beschäftigte gelten. Entscheidend ist, wie die Zusammenarbeit gelebt wird. Ein Vertrag mit einem Unternehmen ändert die Ausgangslage, ersetzt aber keine Prüfung im Einzelfall."
+  date="2026-12-31" {sources}>
+  <h2>Worauf es bei der Einordnung ankommt</h2>
+  <p>Nach § 7 SGB IV sind Anhaltspunkte für eine Beschäftigung eine Tätigkeit nach Weisungen und die Eingliederung in die Arbeitsorganisation des Auftraggebers. Die Bezeichnung im Vertrag entscheidet nicht. Geprüft wird das Gesamtbild der tatsächlichen Zusammenarbeit.</p>
+  <p>Typische Anzeichen bei Softwareentwicklern:</p>
+  <ul>
+    <li>Ihr Teamleiter verteilt die Aufgaben und gibt Arbeitszeiten vor.</li>
+    <li>Der Entwickler arbeitet über lange Zeit nur für Sie.</li>
+    <li>Er nutzt Ihre Geräte und Konten und ist von außen nicht von Angestellten zu unterscheiden.</li>
+    <li>Er trägt kein unternehmerisches Risiko und setzt keine eigenen Mitarbeiter ein.</li>
+  </ul>
+
+  <h2>Das Statusfeststellungsverfahren</h2>
+  <p>Auftraggeber und Auftragnehmer können bei der Clearingstelle der Deutschen Rentenversicherung Bund eine Entscheidung über den Erwerbsstatus beantragen (§ 7a SGB IV). Seit dem 1. April 2022 entscheidet die Clearingstelle darin nur noch, ob eine Beschäftigung oder eine selbstständige Tätigkeit vorliegt.</p>
+  <p>Mit der Reform kam die Prognoseentscheidung hinzu. Damit lässt sich der Status schon vor Beginn der Tätigkeit klären. Wird die Arbeit für einen Dritten erbracht, etwa bei einem Einsatz über eine Agentur, kann die Rentenversicherung auch prüfen, ob eine Beschäftigung bei diesem Dritten vorliegt.</p>
+
+  <h2>Was ein Firmenvertrag ändert</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Frage</th><th>Einzelne Freelancer</th><th>Vertrag mit einem Unternehmen</th></tr></thead>
+    <tbody>
+      <tr><th>Vertragspartner</th><td data-l="Freelancer">jede Person einzeln</td><td data-l="Unternehmen">ein Unternehmen</td></tr>
+      <tr><th>Wer teilt die Arbeit ein</th><td data-l="Freelancer">meist Ihr Team</td><td data-l="Unternehmen">die Projektleitung des Anbieters</td></tr>
+      <tr><th>Vertretung und Austausch</th><td data-l="Freelancer">Sie suchen Ersatz</td><td data-l="Unternehmen">Sache des Anbieters</td></tr>
+      <tr><th>Verhältnis zu den Entwicklern</th><td data-l="Freelancer">direkt bei Ihnen</td><td data-l="Unternehmen">beim Anbieter</td></tr>
+    </tbody>
+  </table></div>
+  <p>Der Vertrag mit einem Unternehmen allein genügt nicht. Wenn dessen Leute bei Ihnen eingegliedert sind und ihre Weisungen von Ihnen erhalten, kann eine Arbeitnehmerüberlassung vorliegen, für die der Anbieter eine Erlaubnis braucht. Die Bundesagentur für Arbeit stellt auch hier auf die tatsächliche Durchführung ab.</p>
+
+  <h2>Entwickler, die im Ausland arbeiten</h2>
+  <p>Die deutschen Vorschriften über die Versicherungspflicht gelten grundsätzlich für Personen, die in Deutschland beschäftigt oder selbstständig tätig sind (§ 3 SGB IV). Arbeiten Entwickler ausschließlich aus dem Ausland, ist die Ausgangslage deshalb eine andere als bei Freelancern im Inland. Dafür stellen sich Fragen des dortigen Rechts und, je nach Gestaltung, des Steuerrechts. Auch das gehört in eine fachkundige Prüfung.</p>
+
+  <h2>Was Sie selbst tun können</h2>
+  <ul>
+    <li>Vereinbaren Sie Ergebnisse oder klar umrissene Leistungen statt bloßer Anwesenheit.</li>
+    <li>Lassen Sie Aufgaben über die Projektleitung des Anbieters verteilen. Fachliche Abstimmung mit den Entwicklern bleibt davon unberührt.</li>
+    <li>Regeln Sie Urlaub, Vertretung und Arbeitszeiten nicht selbst.</li>
+    <li>Halten Sie fest, wie die Zusammenarbeit tatsächlich abläuft, und prüfen Sie nach einigen Monaten, ob Vertrag und Praxis noch zusammenpassen.</li>
+  </ul>
+  <p>Wie Alderis diese Punkte umsetzt, steht unter <a href="/team-extension/">Guided Team Extension</a>. Eine Zusage über die rechtliche Einordnung im Einzelfall geben wir nicht.</p>
+</Guide>

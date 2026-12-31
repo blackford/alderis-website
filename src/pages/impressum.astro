@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../site';
+---
+<Base title="Impressum | Alderis" description="Impressum von Alderis, einer Marke der Arnold IT-Consulting GmbH, Leinefelde-Worbis." h1="Impressum" close={false}>
+  <section class="sec"><div class="wrap flow">
+    <h2>Angaben nach § 5 DDG</h2>
+    <p>Alderis ist eine Marke der<br />{site.name}<br />{site.street}<br />{site.zip} {site.city}<br />Deutschland</p>
+    <p>Geschäftsführer: {site.managingDirector}</p>
+    <p>Registergericht: {site.court}<br />Registernummer: {site.hrb}<br />Umsatzsteuer-Identifikationsnummer: {site.vatId}</p>
+    <h2>Kontakt</h2>
+    <p>Telefon: <a href={`tel:${site.phoneHref}`}>{site.phone}</a><br />E-Mail: <a href={`mailto:${site.email}`}>{site.email}</a></p>
+    <h2>Verantwortlich für redaktionelle Inhalte nach § 18 Abs. 2 MStV</h2>
+    <p>{site.managingDirector}, Anschrift wie oben</p>
+    <h2>Streitbeilegung</h2>
+    <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+  </div></section>
+</Base>

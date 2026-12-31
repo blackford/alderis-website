@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../site';
+const body = encodeURIComponent('Guten Tag,\n\ndarum geht es (Produkt oder Vorhaben):\n\nTechnik:\n\nGewünschter Start und Umfang:\n\nTelefon für Rückfragen:\n');
+const schema = [{ '@type': 'ContactPage', url: `${site.url}/kontakt/`, about: { '@id': `${site.url}/#unternehmen` } }];
+---
+<Base title="Kontakt | Alderis" description="Kontakt zu Alderis: Erstgespräch zu Team Extension oder Project Delivery anfragen, per Telefon oder E-Mail."
+  h1="Kontakt" lede="Ein paar Sätze genügen für den Anfang. Im Erstgespräch klären wir, ob wir die richtigen Leute für Ihr Vorhaben haben und welches Modell passt."
+  alt="/en/contact/" {schema} close={false}>
+  <section class="sec"><div class="wrap two">
+    <div class="flow">
+      <h2>Direkt erreichbar</h2>
+      <p style="font:620 1.3rem/1.6 var(--head);overflow-wrap:anywhere"><a href={`tel:${site.phoneHref}`}>{site.phone}</a><br /><a href={`mailto:${site.email}`}>{site.email}</a></p>
+      <p>{site.brand}<br />{site.name}<br />{site.contactStreet}<br />{site.zip} {site.city}</p>
+    </div>
+    <div class="flow">
+      <h2>Hilfreiche Angaben</h2>
+      <ul>
+        <li>Um welches Produkt oder Vorhaben geht es, und mit welcher Technik?</li>
+        <li>Suchen Sie Verstärkung für Ihr Team oder wollen Sie ein Vorhaben abgeben?</li>
+        <li>Wie viele Entwickler arbeiten bei Ihnen daran, und wer entscheidet fachlich?</li>
+        <li>Wann soll es losgehen, und für wie lange?</li>
+      </ul>
+      <p>Bitte schicken Sie in der ersten Nachricht keine Zugangsdaten und keine personenbezogenen Daten Ihrer Kunden.</p>
+      <p style="margin-top:28px"><a class="btn" href={`mailto:${site.email}?subject=${encodeURIComponent('Anfrage über alderis.de')}&body=${body}`}>E-Mail mit Vorlage öffnen</a></p>
+    </div>
+  </div></section>
+</Base>

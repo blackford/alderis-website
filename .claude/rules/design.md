@@ -1,0 +1,17 @@
+---
+paths:
+  - "src/styles/**"
+  - "src/layouts/**"
+  - "src/components/**"
+---
+
+# Gestaltung
+
+- Farben nur über die Variablen in `global.css`: Papierton als Grundfläche, dunkles Grün für Text und dunkle Flächen, Erlenrot für Aktionen und einen Akzent je Ansicht.
+- Zeichen: zwei Punkte mit einer Linie (zwei Standorte, eine Verbindung). Steht im Kopf, im Favicon und im Vorschaubild.
+- Schriften: Archivo (breit gesetzt) für Überschriften, Instrument Sans für Fließtext. Lokal über Fontsource.
+- Struktur entsteht durch Linien und Abstand. Keine Kartenraster mit Schatten, keine Verläufe, keine Einblendeffekte beim Scrollen.
+- Das Schaubild `Aufbau` ist das Leitbild der Startseite. Andere Seiten bleiben ohne Bild.
+- Nummern nur für echte Abfolgen.
+- Bei 375 px Breite prüfen: kein seitliches Scrollen, Text im Schaubild lesbar.
+- Ändert sich die H1 der Startseite, `public/og.png` (1200 × 630) neu erzeugen.

@@ -1,0 +1,36 @@
+---
+// Leitbild der Startseite: wer mit wem spricht und wo der Vertrag liegt.
+const { lang = 'de' } = Astro.props;
+const t = lang === 'de'
+  ? { label: 'Schaubild: Ihr Unternehmen schließt einen Vertrag mit Alderis in Deutschland. Die Projektleitung von Alderis steuert das Entwicklerteam in Serbien.',
+      you: 'Ihr Unternehmen', youSub: 'Ziele, Fachwissen, Abnahme', pl: 'Projektleitung', plSub: 'Alderis, Deutschland', team: 'Entwicklerteam', teamSub: 'Serbien, gleiche Zeitzone',
+      a: 'ein Vertrag,', a2: 'ein Ansprechpartner', b: 'Planung, Review,', b2: 'tägliche Abstimmung' }
+  : { label: 'Diagram: your company signs one contract with Alderis in Germany. The Alderis project lead manages the development team in Serbia.',
+      you: 'Your company', youSub: 'Goals, domain knowledge, sign-off', pl: 'Project lead', plSub: 'Alderis, Germany', team: 'Development team', teamSub: 'Serbia, same time zone',
+      a: 'one contract,', a2: 'one contact', b: 'planning, review,', b2: 'daily alignment' };
+---
+<svg class="bild" viewBox="0 0 460 470" role="img" aria-label={t.label} font-family="'Archivo Variable',Arial,sans-serif">
+  <g stroke="#14251f" stroke-width="2" fill="none">
+    <path d="M150 104v62" /><path d="M150 262v62" />
+  </g>
+  <g font-size="15.5" fill="#56665f" font-family="'Instrument Sans Variable',Arial,sans-serif">
+    <text x="170" y="131">{t.a}</text><text x="170" y="151">{t.a2}</text>
+    <text x="170" y="289">{t.b}</text><text x="170" y="309">{t.b2}</text>
+  </g>
+  <rect x="20" y="12" width="300" height="92" rx="4" fill="#fffdf8" stroke="#14251f" stroke-width="2" />
+  <text x="42" y="52" font-size="23" font-weight="700" fill="#14251f">{t.you}</text>
+  <text x="42" y="80" font-size="16" fill="#56665f" font-family="'Instrument Sans Variable',Arial,sans-serif">{t.youSub}</text>
+
+  <rect x="20" y="166" width="380" height="96" rx="4" fill="#16302a" />
+  <circle cx="366" cy="214" r="13" fill="#c94f27" />
+  <text x="42" y="208" font-size="23" font-weight="700" fill="#fff">{t.pl}</text>
+  <text x="42" y="236" font-size="16" fill="#cfdcd4" font-family="'Instrument Sans Variable',Arial,sans-serif">{t.plSub}</text>
+
+  <rect x="20" y="324" width="420" height="132" rx="4" fill="#ebe5d6" stroke="#14251f" stroke-width="2" />
+  <text x="42" y="364" font-size="23" font-weight="700" fill="#14251f">{t.team}</text>
+  <text x="42" y="392" font-size="16" fill="#56665f" font-family="'Instrument Sans Variable',Arial,sans-serif">{t.teamSub}</text>
+  <g fill="#14251f">
+    <circle cx="52" cy="426" r="10" /><circle cx="86" cy="426" r="10" /><circle cx="120" cy="426" r="10" /><circle cx="154" cy="426" r="10" />
+  </g>
+  <circle cx="188" cy="426" r="9" fill="none" stroke="#14251f" stroke-width="2" stroke-dasharray="4 4" />
+</svg>

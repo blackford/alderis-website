@@ -1,0 +1,150 @@
+---
+import '@fontsource-variable/archivo/wdth.css';
+import '@fontsource-variable/instrument-sans/wght.css';
+import '../styles/global.css';
+import kopfSchrift from '@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2?url';
+import textSchrift from '@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2?url';
+import { site, nav, ui, type Lang } from '../site';
+
+interface Props {
+  title: string;
+  description: string;
+  lang?: Lang;
+  // Pfad derselben Seite in der anderen Sprache, falls es sie gibt
+  alt?: string;
+  h1?: string;
+  lede?: string;
+  crumb?: [string, string][];
+  schema?: Record<string, unknown>[];
+  noindex?: boolean;
+  close?: boolean;
+  ogType?: string;
+}
+const { title, description, lang = 'de', alt, h1, lede, crumb = [], schema = [], noindex = false, close = true, ogType = 'website' } = Astro.props;
+const t = ui[lang], menu = nav[lang];
+const path = Astro.url.pathname;
+const abs = (p: string) => new URL(p, site.url).href;
+const canonical = abs(path);
+const other = alt ?? ui[lang === 'de' ? 'en' : 'de'].home;
+const org = {
+  '@type': 'ProfessionalService',
+  '@id': `${site.url}/#unternehmen`,
+  name: site.brand,
+  legalName: site.name,
+  url: `${site.url}/`,
+  logo: `${site.url}/favicon.svg`,
+  image: `${site.url}/og.png`,
+  description: lang === 'de'
+    ? 'Softwareentwicklung mit deutscher Projektleitung und einem Entwicklerteam in Serbien, als Teamerweiterung oder als Projekt mit Ergebnisverantwortung.'
+    : 'Software development with German project management and a development team in Serbia, as a team extension or as a project with responsibility for the result.',
+  telephone: site.phoneHref,
+  email: site.email,
+  address: { '@type': 'PostalAddress', streetAddress: site.contactStreet, postalCode: site.zip, addressLocality: site.city, addressCountry: 'DE' },
+  areaServed: ['DE', 'AT', 'CH'],
+  knowsAbout: ['Nearshore-Softwareentwicklung', 'Team Extension', 'Softwareprojekte', 'Projektleitung'],
+  parentOrganization: { '@type': 'Organization', name: site.name },
+};
+const graph: Record<string, unknown>[] = [
+  org,
+  { '@type': 'WebSite', '@id': `${site.url}/#website`, url: `${site.url}/`, name: site.brand, inLanguage: ['de', 'en'], publisher: { '@id': org['@id'] } },
+  ...schema,
+];
+if (h1) {
+  graph.push({
+    '@type': 'BreadcrumbList',
+    itemListElement: [[t.homeName, t.home], ...crumb, [h1, path]].map(([name, href], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(href) })),
+  });
+}
+const json = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+const cur = (h: string) => (path.startsWith(h) ? 'page' : undefined);
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{title}</title>
+    <link rel="preload" href={kopfSchrift} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={textSchrift} as="font" type="font/woff2" crossorigin />
+    <meta name="description" content={description} />
+    {(noindex || !site.live) && <meta name="robots" content={site.live ? 'noindex,follow' : 'noindex,nofollow'} />}
+    {!noindex && <link rel="canonical" href={canonical} />}
+    {alt && <link rel="alternate" hreflang={lang} href={canonical} />}
+    {alt && <link rel="alternate" hreflang={lang === 'de' ? 'en' : 'de'} href={abs(alt)} />}
+    {alt && <link rel="alternate" hreflang="x-default" href={abs(lang === 'de' ? path : alt)} />}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#f5f1e8" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:locale" content={t.locale} />
+    <meta property="og:site_name" content={site.brand} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={`${site.url}/og.png`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script is:inline type="application/ld+json" set:html={json} />
+  </head>
+  <body>
+    <a class="skip" href="#inhalt">{t.skip}</a>
+    <header class="kopf">
+      <div class="wrap bar">
+        <a class="brand" href={t.home} aria-label={`Alderis, ${t.homeName}`}>
+          <svg viewBox="0 0 34 20" aria-hidden="true"><path d="M7 14 27 6" stroke="#14251f" stroke-width="2.4" stroke-linecap="round" /><circle cx="7" cy="14" r="5" fill="#14251f" /><circle cx="27" cy="6" r="5" fill="#c94f27" /></svg>
+          Alderis
+        </a>
+        <nav aria-label={t.mainNav}>
+          <ul class="nav">
+            {menu.map(([n, h]) => <li><a href={h} aria-current={cur(h)}>{n}</a></li>)}
+            <li class="lang"><a href={other} lang={lang === 'de' ? 'en' : 'de'} hreflang={lang === 'de' ? 'en' : 'de'}>{t.other}</a></li>
+            <li class="cta"><a href={t.contact[1]}>{t.contact[0]}</a></li>
+          </ul>
+        </nav>
+        <details class="menu">
+          <summary>{t.menu}</summary>
+          <ul class="nav">
+            {menu.map(([n, h]) => <li><a href={h}>{n}</a></li>)}
+            <li class="lang"><a href={other} lang={lang === 'de' ? 'en' : 'de'}>{t.other}</a></li>
+            <li class="cta"><a href={t.contact[1]}>{t.contact[0]}</a></li>
+          </ul>
+        </details>
+      </div>
+    </header>
+    <main id="inhalt">
+      {h1 && (
+        <div class="wrap intro">
+          {crumb.length > 0 && <p class="crumb">{crumb.map(([n, h]) => <a href={h}>{n}</a>)}</p>}
+          <h1>{h1}</h1>
+          {lede && <p class="lede">{lede}</p>}
+          <slot name="intro" />
+        </div>
+      )}
+      <slot />
+      {close && (
+        <section class="close">
+          <div class="wrap">
+            <div>
+              <h2>{t.closeTitle}</h2>
+              <p>{t.closeText}</p>
+              <p style="margin-top:26px"><a class="btn" href={t.contact[1]}>{t.closeBtn}</a></p>
+            </div>
+            <p class="ways"><a href={`tel:${site.phoneHref}`}>{site.phone}</a><br /><a href={`mailto:${site.email}`}>{site.email}</a></p>
+          </div>
+        </section>
+      )}
+    </main>
+    <footer>
+      <div class="wrap">
+        <address>
+          <strong style="color:#fff">{site.brand}</strong><br />{site.name}<br />{site.contactStreet}<br />{site.zip} {site.city}<br />
+          <a href={`tel:${site.phoneHref}`}>{site.phone}</a><br /><a href={`mailto:${site.email}`}>{site.email}</a>
+        </address>
+        <ul>{menu.map(([n, h]) => <li><a href={h}>{n}</a></li>)}<li><a href={t.contact[1]}>{t.contact[0]}</a></li></ul>
+        <ul>
+          {t.legal.map(([n, h]) => <li><a href={h}>{n}</a></li>)}
+          <li><a href={other} lang={lang === 'de' ? 'en' : 'de'}>{t.other}</a></li>
+        </ul>
+        <p class="fine">{t.brandLine}</p>
+      </div>
+    </footer>
+  </body>
+</html>

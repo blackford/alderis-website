@@ -1,0 +1,50 @@
+---
+import Guide from '../../layouts/Guide.astro';
+const sources = [
+  ['Europäische Kommission: Liste der Angemessenheitsbeschlüsse', 'https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en'],
+  ['Durchführungsbeschluss (EU) 2021/914: Standardvertragsklauseln', 'https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/deu'],
+  ['Europäischer Datenschutzausschuss: Empfehlungen 01/2020 zu ergänzenden Maßnahmen', 'https://edpb.europa.eu/system/files/2022-04/edpb_recommendations_202001vo.2.0_supplementarymeasurestransferstools_de.pdf'],
+  ['Europäischer Datenschutzausschuss: Leitlinien 05/2021 zum Begriff der Übermittlung', 'https://www.edpb.europa.eu/system/files/2023-09/edpb_guidelines_05-2021_interplay_between_the_application_de.pdf'],
+];
+---
+<Guide title="Entwickler in Serbien und die DSGVO: was zu regeln ist | Alderis"
+  description="Serbien ist ein Drittland ohne Angemessenheitsbeschluss. Welche Verträge Sie brauchen, wann überhaupt eine Übermittlung vorliegt und wie Entwicklung ohne Personendaten geht."
+  h1="Entwickler in Serbien und die DSGVO"
+  lede="Serbien gehört nicht zur EU und steht nicht auf der Liste der Länder mit Angemessenheitsbeschluss. Sobald Entwickler dort auf personenbezogene Daten zugreifen können, brauchen Sie eine zusätzliche Grundlage, in der Regel Standardvertragsklauseln. Am einfachsten ist es, wenn das Team gar keine echten Personendaten sieht."
+  date="2026-12-31" {sources}>
+  <h2>Wann eine Übermittlung vorliegt</h2>
+  <p>Eine Übermittlung in ein Drittland setzt nicht voraus, dass Daten dorthin kopiert werden. Nach den Leitlinien des Europäischen Datenschutzausschusses genügt es, wenn ein Empfänger im Drittland Zugriff auf die Daten erhält. Ein Entwickler in Serbien, der sich auf Ihre Produktivdatenbank in Frankfurt verbindet, fällt darunter.</p>
+  <p>Keine Übermittlung liegt vor, wenn das Team nur mit Quellcode und mit Testdaten ohne Personenbezug arbeitet.</p>
+
+  <h2>Die Rechtslage für Serbien</h2>
+  <p>Die DSGVO erlaubt Übermittlungen in Drittländer auf drei Wegen: mit einem Angemessenheitsbeschluss der Kommission (Art. 45), mit geeigneten Garantien (Art. 46) oder in engen Ausnahmefällen (Art. 49). Für Serbien gibt es keinen Angemessenheitsbeschluss. Für eine dauerhafte Zusammenarbeit bleiben damit die geeigneten Garantien, in der Praxis die Standardvertragsklauseln der Kommission von 2021.</p>
+
+  <h2>Welche Verträge nötig sind</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Zwischen</th><th>Vertrag</th><th>Grundlage</th></tr></thead>
+    <tbody>
+      <tr><th>Ihnen und dem deutschen Anbieter</th><td data-l="Vertrag">Vertrag zur Auftragsverarbeitung</td><td data-l="Grundlage">Art. 28 DSGVO</td></tr>
+      <tr><th>Ihnen und dem deutschen Anbieter</th><td data-l="Vertrag">Genehmigung des Unterauftragnehmers in Serbien</td><td data-l="Grundlage">Art. 28 Abs. 2 DSGVO</td></tr>
+      <tr><th>Anbieter und Unternehmen in Serbien</th><td data-l="Vertrag">Standardvertragsklauseln für die Weitergabe an einen Unterauftragsverarbeiter</td><td data-l="Grundlage">Art. 46 DSGVO, Beschluss (EU) 2021/914</td></tr>
+    </tbody>
+  </table></div>
+  <p>Zu den Klauseln gehört eine Prüfung, ob Recht und Praxis im Empfängerland ihrer Einhaltung entgegenstehen. Der Datenschutzausschuss beschreibt dafür ein Vorgehen in Schritten und nennt ergänzende Maßnahmen wie Verschlüsselung und Pseudonymisierung. Das Ergebnis wird dokumentiert.</p>
+
+  <h2>Der einfachere Weg: ohne echte Personendaten entwickeln</h2>
+  <ul>
+    <li>Entwicklungs- und Testumgebungen erhalten erzeugte oder anonymisierte Daten.</li>
+    <li>Produktivsysteme liegen in der EU. Zugriff darauf haben nur Personen in der EU.</li>
+    <li>Fehleranalysen an Produktivdaten übernimmt Ihr Team oder die Projektleitung in Deutschland und gibt bereinigte Auszüge weiter.</li>
+    <li>Protokolle und Fehlermeldungen werden so eingestellt, dass sie keine Namen, E-Mail-Adressen oder Kennungen enthalten.</li>
+  </ul>
+  <p>Das senkt den Aufwand und ist auch aus Sicht der Datensparsamkeit die bessere Lösung. Die Verträge schließen wir trotzdem ab, damit ein versehentlicher Zugriff nicht ohne Grundlage geschieht.</p>
+
+  <h2>Fragen an den Anbieter</h2>
+  <ol>
+    <li>Welches Unternehmen in Serbien ist beteiligt, und ist es im Vertrag zur Auftragsverarbeitung genannt?</li>
+    <li>Sind Standardvertragsklauseln abgeschlossen, und liegt die Prüfung des Empfängerlands vor?</li>
+    <li>Auf welche Systeme hat das Team Zugriff, und wer vergibt und entzieht die Rechte?</li>
+    <li>Wie sind Geräte, Konten und Vertraulichkeit der Entwickler geregelt?</li>
+  </ol>
+  <p>Wie wir das bei Alderis handhaben, steht unter <a href="/zusammenarbeit/">Zusammenarbeit</a>. Welche Modelle es gibt, zeigt der <a href="/ratgeber/nearshore-modelle-vergleich/">Vergleich der Nearshore-Modelle</a>.</p>
+</Guide>

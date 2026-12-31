@@ -1,0 +1,48 @@
+---
+import Guide from '../../layouts/Guide.astro';
+const sources = [
+  ['Bundesagentur für Arbeit: Merkblatt zur Abgrenzung von Arbeitnehmerüberlassung, Werk- und Dienstvertrag', 'https://www.arbeitsagentur.de/datei/merkblatt-abgrenzung-zwischen-arbeitnehmerueberlassung-einsatz-arbeitnehmern_ba029700.pdf'],
+  ['Bundesagentur für Arbeit: Fachliche Weisungen zum Arbeitnehmerüberlassungsgesetz', 'https://www.arbeitsagentur.de/datei/fw-aueg_ba026870.pdf'],
+];
+---
+<Guide title="Nearshore-Modelle im Vergleich: wer steuert, wer haftet | Alderis"
+  description="Body Leasing, Team Extension, Dedicated Team und Festpreisprojekt im Vergleich: wer die Entwickler führt, wer das Risiko trägt und wann welches Modell passt."
+  h1="Nearshore-Modelle im Vergleich"
+  lede="Nearshore-Anbieter verkaufen unter ähnlichen Namen sehr verschiedene Dinge. Der Unterschied liegt in zwei Fragen: Wer führt die Entwickler, und wer steht für das Ergebnis ein? Davon hängen Preis, Aufwand auf Ihrer Seite und die rechtliche Einordnung ab."
+  date="2026-12-31" {sources}>
+  <h2>Die vier üblichen Modelle</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Modell</th><th>Wer führt</th><th>Abrechnung</th><th>Risiko für Termin und Ergebnis</th></tr></thead>
+    <tbody>
+      <tr><th>Body Leasing</th><td data-l="Wer führt">Sie, jeden einzelnen Entwickler</td><td data-l="Abrechnung">Stunden oder Tage</td><td data-l="Risiko">bei Ihnen</td></tr>
+      <tr><th>Team Extension mit Projektleitung</th><td data-l="Wer führt">Projektleitung des Anbieters nach Ihren Prioritäten</td><td data-l="Abrechnung">Aufwand mit Nachweis</td><td data-l="Risiko">geteilt: Sie für die Richtung, der Anbieter für die Lieferung</td></tr>
+      <tr><th>Dedicated Team</th><td data-l="Wer führt">Teamleitung des Anbieters, Sie als Product Owner</td><td data-l="Abrechnung">Monatspreis je Team</td><td data-l="Risiko">geteilt</td></tr>
+      <tr><th>Festpreisprojekt</th><td data-l="Wer führt">der Anbieter</td><td data-l="Abrechnung">Preis für ein vereinbartes Ergebnis</td><td data-l="Risiko">beim Anbieter, soweit der Umfang beschrieben ist</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Body Leasing: günstig im Angebot, teuer in der Führung</h2>
+  <p>Beim Body Leasing stellt der Anbieter Personen bereit, und Ihr Team führt sie wie eigene Mitarbeiter. Der Stundensatz ist meist der niedrigste am Markt. Dafür tragen Sie Einarbeitung, Aufgabenverteilung, Qualitätskontrolle und Vertretung selbst.</p>
+  <p>Rechtlich ist dieses Modell das heikelste. Die Bundesagentur für Arbeit grenzt Werk- und Dienstverträge von der Arbeitnehmerüberlassung unter anderem danach ab, wer den eingesetzten Personen Weisungen erteilt und ob sie in den Betrieb des Auftraggebers eingegliedert sind. Arbeitnehmerüberlassung braucht eine Erlaubnis. Bei einzelnen Selbstständigen stellt sich die Frage der Scheinselbstständigkeit, siehe <a href="/ratgeber/freelancer-oder-firmenvertrag/">Freelancer einzeln beauftragen oder Firmenvertrag</a>.</p>
+
+  <h2>Team Extension mit Projektleitung</h2>
+  <p>Hier bringt der Anbieter eine Projektleitung mit, die das Team einteilt und Ergebnisse prüft. Sie geben Ziele und Reihenfolge vor und sprechen fachlich direkt mit den Entwicklern. Einzelanweisungen, Urlaubsplanung und Vertretung liegen beim Anbieter.</p>
+  <p>Das Modell eignet sich, wenn die Arbeit eng mit Ihrem Produkt verzahnt ist und sich nicht im Voraus als fertiges Paket beschreiben lässt. So arbeitet Alderis in der <a href="/team-extension/">Guided Team Extension</a>.</p>
+
+  <h2>Dedicated Team</h2>
+  <p>Ein festes Team arbeitet dauerhaft nur für Sie und wird als Ganzes bezahlt. Das lohnt sich bei einem Produkt mit langem Horizont und gleichmäßiger Arbeit. Bei schwankendem Bedarf zahlen Sie Leerlauf mit.</p>
+
+  <h2>Festpreisprojekt</h2>
+  <p>Der Anbieter schuldet ein Ergebnis zu einem Preis. Das funktioniert, wenn Umfang und Abnahmekriterien vorher feststehen. Je unklarer der Umfang, desto höher der Risikoaufschlag im Preis oder der Streit über Änderungen danach.</p>
+  <p>Bei offenen Fragen hilft eine kurze, bezahlte Klärungsphase vor dem eigentlichen Angebot. So gehen wir bei <a href="/project-delivery/">Project Delivery</a> vor.</p>
+
+  <h2>Fünf Fragen an jeden Anbieter</h2>
+  <ol>
+    <li>Mit welcher Gesellschaft schließe ich den Vertrag, und nach welchem Recht?</li>
+    <li>Wer erteilt den Entwicklern Weisungen, und wer vertritt sie bei Ausfall?</li>
+    <li>Sind die Entwickler angestellt oder selbstständig, und bei wem?</li>
+    <li>Wo liegt der Quellcode während der Arbeit, und wann gehen die Rechte über?</li>
+    <li>In welchem Land wird gearbeitet, und was folgt daraus für den Datenschutz?</li>
+  </ol>
+  <p>Zur letzten Frage: <a href="/ratgeber/serbien-dsgvo-drittland/">Entwickler in Serbien und die DSGVO</a>.</p>
+</Guide>

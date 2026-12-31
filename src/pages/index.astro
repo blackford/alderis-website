@@ -1,0 +1,82 @@
+---
+import Base from '../layouts/Base.astro';
+import Aufbau from '../components/Aufbau.astro';
+import { guides } from '../site';
+---
+<Base title="Alderis: Nearshore-Entwicklung mit deutscher Projektleitung"
+  description="Softwareentwicklung mit deutscher Projektleitung und Entwicklerteam in Serbien. Als Teamerweiterung oder als Projekt, mit einem Vertrag und einem Ansprechpartner." alt="/en/">
+  <section class="hero"><div class="wrap">
+    <div>
+      <h1><span>Deutsche Projektleitung.</span><span>Entwicklerteam in Serbien.</span></h1>
+      <p class="lede">Alderis verstärkt Ihr Softwareteam oder liefert ein ganzes Vorhaben. Sie schließen einen Vertrag mit einer deutschen GmbH und sprechen mit einer Projektleitung, die für Planung und Ergebnis einsteht. Entwickelt wird in Serbien, in Ihrer Zeitzone.</p>
+      <p class="act"><a class="btn" href="/kontakt/">Erstgespräch anfragen</a><a class="link2" href="/zusammenarbeit/">So läuft die Zusammenarbeit</a></p>
+    </div>
+    <Aufbau />
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <dl class="facts">
+      <div><dt>Ein Vertrag</dt><dd>Ihr Vertragspartner ist die Arnold IT-Consulting GmbH in Thüringen. Es gilt deutsches Recht, die Rechnung kommt aus Deutschland.</dd></div>
+      <div><dt>Eine Projektleitung</dt><dd>Sie plant mit Ihnen, teilt die Arbeit ein und meldet früh, wenn ein Termin wackelt. Auf Deutsch.</dd></div>
+      <div><dt>Gleiche Zeitzone</dt><dd>In Serbien gilt die mitteleuropäische Zeit. Abstimmungen finden zu Ihren Bürozeiten statt.</dd></div>
+      <div><dt>Ihr Code</dt><dd>Das Team arbeitet in Ihrem Repository. Der Quellcode liegt vom ersten Tag an bei Ihnen.</dd></div>
+    </dl>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <h2 class="head">Zwei Wege, je nachdem, wer steuern soll</h2>
+    <div class="duo">
+      <article>
+        <p class="tag">Ihr Team braucht Verstärkung</p>
+        <h3>Guided Team Extension</h3>
+        <p>Entwickler aus unserem Team arbeiten an Ihrem Produkt mit, in Ihren Werkzeugen und Ihrem Takt. Sie setzen die Prioritäten. Unsere Projektleitung teilt die Arbeit ein und hält Qualität und Termine nach.</p>
+        <ul>
+          <li>Abrechnung nach Aufwand, mit Stundennachweis je Monat</li>
+          <li>Besetzung und Umfang lassen sich anpassen</li>
+        </ul>
+        <p><a href="/team-extension/">Team Extension im Detail</a></p>
+      </article>
+      <article>
+        <p class="tag">Sie brauchen ein Ergebnis</p>
+        <h3>Project Delivery</h3>
+        <p>Wir übernehmen ein abgegrenztes Vorhaben vom Konzept bis zur Übergabe. Sie beschreiben das Ziel und nehmen Zwischenstände ab. Planung, Umsetzung und Test liegen bei uns.</p>
+        <ul>
+          <li>Festpreis oder Etappen, sobald der Umfang feststeht</li>
+          <li>Architektur, Entwicklung und Übergabe aus einer Hand</li>
+        </ul>
+        <p><a href="/project-delivery/">Project Delivery im Detail</a></p>
+      </article>
+    </div>
+  </div></section>
+
+  <section class="sec pale"><div class="wrap two">
+    <h2>Für wen Alderis passt</h2>
+    <div class="flow">
+      <p>Alderis richtet sich an Softwarefirmen und IT-Abteilungen, die mehr Vorhaben haben als Entwickler. Auf Ihrer Seite gibt es jemanden, der fachlich entscheidet, etwa einen Product Owner oder eine Entwicklungsleitung.</p>
+      <ul>
+        <li>Sie wollen schneller liefern, als Sie einstellen können.</li>
+        <li>Sie wollen ein Vorhaben abgeben, ohne es aus der Hand zu verlieren.</li>
+        <li>Sie wollen einen Vertragspartner in Deutschland statt einzelner Verträge mit Freelancern.</li>
+      </ul>
+      <h3>Wofür Alderis nicht gedacht ist</h3>
+      <p>Wir vermitteln keine einzelnen Entwickler ohne Steuerung und arbeiten nicht dauerhaft bei Ihnen vor Ort. Wenn Ihr Betrieb keine eigene IT-Abteilung hat und einen Partner für Beratung, KI und Modernisierung sucht, ist <a href="https://arnold-it-consulting.com/" rel="noopener">Arnold IT-Consulting</a> die passende Adresse. Dahinter steht dieselbe GmbH.</p>
+    </div>
+  </div></section>
+
+  <section class="sec dark"><div class="wrap">
+    <h2 class="head">Vom ersten Gespräch zum laufenden Team</h2>
+    <ol class="steps">
+      <li><h3>Gespräch</h3><p>Sie schildern Vorhaben, Technik und Zeitplan. Wir sagen offen, ob wir dafür die richtigen Leute haben.</p></li>
+      <li><h3>Vorschlag</h3><p>Sie erhalten Modell, Besetzung mit Profilen und Kosten schriftlich. Die vorgesehenen Entwickler lernen Sie vor dem Start kennen.</p></li>
+      <li><h3>Start</h3><p>Zugänge, Arbeitsweise und erste Aufgaben werden gemeinsam festgelegt. Die Projektleitung begleitet die Einarbeitung.</p></li>
+      <li><h3>Betrieb</h3><p>Sie bekommen jede Woche einen kurzen Stand und jeden Monat den Stundennachweis. Umfang und Besetzung passen wir bei Bedarf an.</p></li>
+    </ol>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <h2 class="head">Ratgeber für die Entscheidung</h2>
+    <ul class="list">
+      {guides.map((g) => <li><a href={g.href}>{g.title}</a><p>{g.text}</p></li>)}
+    </ul>
+  </div></section>
+</Base>

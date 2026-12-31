@@ -1,0 +1,23 @@
+---
+import Base from './Base.astro';
+import { site, deDate } from '../site';
+const { title, description, h1, lede, date, updated = date, sources } = Astro.props;
+const url = new URL(Astro.url.pathname, site.url).href;
+const schema = [{
+  '@type': 'Article', headline: h1, description, datePublished: date, dateModified: updated, inLanguage: 'de',
+  mainEntityOfPage: url, image: `${site.url}/og.png`,
+  author: { '@id': `${site.url}/#unternehmen` }, publisher: { '@id': `${site.url}/#unternehmen` },
+  citation: sources.map((s: string[]) => s[1]),
+}];
+---
+<Base {title} {description} {h1} {lede} crumb={[['Ratgeber', '/ratgeber/']]} {schema} ogType="article">
+  <article class="sec"><div class="wrap two">
+    <aside class="flow">
+      <p class="meta">Stand: <time datetime={updated}>{deDate(updated)}</time><br />Herausgeber: {site.brand}, {site.name}</p>
+      <h3>Quellen</h3>
+      <ul>{sources.map((s: string[]) => <li><a href={s[1]} rel="noopener">{s[0]}</a></li>)}</ul>
+      <p class="meta">Dieser Text ist eine allgemeine Information und keine Rechtsberatung. Lassen Sie Ihren Fall von einer Fachanwältin oder einem Fachanwalt prüfen.</p>
+    </aside>
+    <div class="flow"><slot /></div>
+  </div></article>
+</Base>

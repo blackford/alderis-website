@@ -1,0 +1,61 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../site';
+const schema = [{ '@type': 'Service', name: 'Project Delivery', serviceType: 'Softwareprojekte mit Ergebnisverantwortung', provider: { '@id': `${site.url}/#unternehmen` }, areaServed: ['DE', 'AT', 'CH'], url: `${site.url}/project-delivery/`,
+  description: 'Alderis übernimmt ein abgegrenztes Softwarevorhaben vom Konzept bis zur Übergabe, mit deutscher Projektleitung und Entwicklerteam in Serbien.' }];
+---
+<Base title="Project Delivery: Softwareprojekte mit Ergebnis | Alderis"
+  description="Alderis übernimmt Ihr Softwarevorhaben vom Konzept bis zur Übergabe. Deutsche Projektleitung, Entwicklerteam in Serbien, Festpreis oder Etappen bei klarem Umfang."
+  h1="Project Delivery"
+  lede="Sie geben ein abgegrenztes Vorhaben ab und bekommen ein Ergebnis zurück. Alderis plant, entwickelt, testet und übergibt. Sie beschreiben das Ziel, entscheiden an festen Punkten und nehmen ab."
+  alt="/en/project-delivery/" {schema}>
+  <section class="sec"><div class="wrap two">
+    <h2>Welche Vorhaben sich eignen</h2>
+    <div class="flow">
+      <p>Project Delivery passt, wenn sich ein Vorhaben vom Tagesgeschäft Ihres Teams trennen lässt:</p>
+      <ul>
+        <li>ein neues Modul oder eine neue Anwendung neben dem bestehenden Produkt</li>
+        <li>eine Schnittstelle zwischen zwei Systemen</li>
+        <li>eine interne Anwendung, für die Ihrem Team die Zeit fehlt</li>
+        <li>die Ablösung eines Altsystems in klar geschnittenen Teilen</li>
+      </ul>
+      <p>Ist das Vorhaben eng mit der täglichen Arbeit Ihres Teams verzahnt, ist <a href="/team-extension/">Guided Team Extension</a> meist der bessere Weg.</p>
+    </div>
+  </div></section>
+
+  <section class="sec dark"><div class="wrap">
+    <h2 class="head">Ablauf eines Projekts</h2>
+    <ol class="steps">
+      <li><h3>Klärung</h3><p>Wir arbeiten mit Ihnen Ziel, Umfang und Abnahmekriterien aus. Was offen bleibt, steht ausdrücklich im Angebot.</p></li>
+      <li><h3>Angebot</h3><p>Sie erhalten Umfang, Etappen, Termine und Preis schriftlich. Bei klarem Umfang als Festpreis, sonst je Etappe.</p></li>
+      <li><h3>Umsetzung</h3><p>Das Team liefert in kurzen Abständen lauffähige Zwischenstände. Sie sehen den Fortschritt und können früh korrigieren.</p></li>
+      <li><h3>Übergabe</h3><p>Nach der Abnahme übergeben wir Quellcode und Dokumentation und arbeiten Ihr Team ein.</p></li>
+    </ol>
+  </div></section>
+
+  <section class="sec"><div class="wrap two">
+    <h2>Festpreis oder Etappen</h2>
+    <div class="flow">
+      <div class="scroll"><table class="stack">
+        <thead><tr><th>Abrechnung</th><th>Passt, wenn</th><th>Änderungen</th></tr></thead>
+        <tbody>
+          <tr><th>Festpreis</th><td data-l="Passt, wenn">Umfang und Abnahmekriterien vor dem Start feststehen</td><td data-l="Änderungen">werden einzeln bewertet und vereinbart</td></tr>
+          <tr><th>Etappen</th><td data-l="Passt, wenn">das Ziel klar ist, der Weg aber noch Fragen offen lässt</td><td data-l="Änderungen">fließen in die Planung der nächsten Etappe ein</td></tr>
+        </tbody>
+      </table></div>
+      <p>Einen Festpreis für ein unklares Vorhaben bieten wir nicht an. Er wäre entweder zu hoch angesetzt oder führt später zu Streit über den Umfang. In solchen Fällen beginnen wir mit einer kurzen Klärungsetappe.</p>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap two">
+    <h2>Was Sie beitragen</h2>
+    <div class="flow">
+      <ul>
+        <li>eine Person, die fachliche Fragen beantwortet und Zwischenstände abnimmt</li>
+        <li>Zugang zu den Systemen, an die angebunden wird, oder zu Testumgebungen</li>
+        <li>Testdaten ohne echte Personendaten, wo immer das möglich ist</li>
+      </ul>
+      <p>Nach der Übergabe betreibt und pflegt Ihr Team die Anwendung selbst. Wenn Sie weiter Unterstützung wollen, entwickeln wir im Modell Team Extension mit. Wie Rollen und Berichte aussehen, steht unter <a href="/zusammenarbeit/">Zusammenarbeit</a>.</p>
+    </div>
+  </div></section>
+</Base>

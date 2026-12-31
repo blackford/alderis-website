@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+const faq = [
+  ['Wo sitzt das Entwicklerteam?', 'In Serbien. Die Entwickler arbeiten dort über unser Partnerunternehmen. Vertrag, Projektleitung und Abrechnung liegen bei der Arnold IT-Consulting GmbH in Deutschland.'],
+  ['Kann ich die Entwickler vor dem Start kennenlernen?', 'Ja. Sie erhalten die Profile der vorgesehenen Entwickler und sprechen vor dem Start mit ihnen.'],
+  ['In welcher Sprache wird gearbeitet?', 'Mit der Projektleitung sprechen Sie Deutsch. Im Team und in Tickets, Code und Dokumentation ist Englisch die Arbeitssprache.'],
+  ['Wem gehört der Quellcode?', 'Das Team arbeitet in Ihrem Repository, der Code liegt also von Beginn an bei Ihnen. Die Nutzungsrechte regelt der Vertrag.'],
+  ['Was passiert, wenn ein Entwickler ausfällt?', 'Die Projektleitung organisiert Vertretung und Einarbeitung. Dafür achten wir darauf, dass Wissen nie bei einer einzelnen Person liegt.'],
+  ['Arbeitet das Team auch vor Ort?', 'Nein. Die Zusammenarbeit läuft aus der Ferne. Für einen Auftakt oder einen Workshop kann die Projektleitung zu Ihnen kommen.'],
+];
+const schema = [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
+---
+<Base title="Zusammenarbeit: Rollen, Berichte, Verträge | Alderis"
+  description="So arbeitet Alderis: wer wofür zuständig ist, welche Berichte Sie bekommen, in welcher Sprache gesprochen wird und was vertraglich und beim Datenschutz geregelt ist."
+  h1="So läuft die Zusammenarbeit"
+  lede="Sie haben einen Ansprechpartner in Deutschland, der Ihr Vorhaben kennt und das Team in Serbien führt. Diese Seite zeigt, wer wofür zuständig ist, was Sie regelmäßig von uns bekommen und was im Vertrag steht."
+  alt="/en/how-we-work/" {schema}>
+  <section class="sec"><div class="wrap two">
+    <h2>Rollen</h2>
+    <div class="flow">
+      <div class="scroll"><table class="stack">
+        <thead><tr><th>Rolle</th><th>Wo</th><th>Zuständig für</th></tr></thead>
+        <tbody>
+          <tr><th>Ihre fachliche Leitung</th><td data-l="Wo">bei Ihnen</td><td data-l="Zuständig für">Ziele, Prioritäten, Abnahme</td></tr>
+          <tr><th>Projektleitung Alderis</th><td data-l="Wo">Deutschland</td><td data-l="Zuständig für">Planung, Einteilung, Qualität, Termine, Vertrag</td></tr>
+          <tr><th>Entwicklerteam</th><td data-l="Wo">Serbien</td><td data-l="Zuständig für">Umsetzung, Tests, Code-Review</td></tr>
+        </tbody>
+      </table></div>
+      <p>Die Projektleitung ist kein Vermittler zwischen Ihnen und dem Team. Ihre Fachleute und unsere Entwickler sprechen direkt miteinander, wenn es um die Sache geht. Die Projektleitung ist zuständig, wenn es um Umfang, Termine, Besetzung und Geld geht.</p>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap two">
+    <h2>Was Sie regelmäßig bekommen</h2>
+    <div class="flow">
+      <ul>
+        <li><strong>Jede Woche</strong> einen kurzen Stand: was fertig ist, was als Nächstes kommt, wo etwas hakt.</li>
+        <li><strong>Jeden Monat</strong> den Stundennachweis zur Rechnung, bei Team Extension aufgeschlüsselt nach Aufgaben.</li>
+        <li><strong>Sofort</strong> eine Meldung, wenn ein Termin oder der Aufwand gefährdet ist. Schlechte Nachrichten kommen früh und mit einem Vorschlag.</li>
+      </ul>
+      <p>Besprochen wird über Ihr Werkzeug oder über Microsoft Teams. Tickets und Code bleiben in Ihren Systemen.</p>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap two">
+    <h2>Vertrag und Datenschutz</h2>
+    <div class="flow">
+      <ul>
+        <li>Ein Vertrag mit der Arnold IT-Consulting GmbH nach deutschem Recht, je nach Modell über Leistungen nach Aufwand oder über ein Projekt.</li>
+        <li>Vertraulichkeit ist vereinbart, auch mit jedem Entwickler im Team.</li>
+        <li>Wenn personenbezogene Daten berührt sind, schließen wir einen Vertrag zur Auftragsverarbeitung. Serbien ist ein Drittland, deshalb kommen Standardvertragsklauseln hinzu.</li>
+        <li>Entwickelt wird nach Möglichkeit mit Testdaten. Zugriff auf Produktivdaten gibt es nur, wenn Sie ihn ausdrücklich freigeben.</li>
+      </ul>
+      <p>Hintergründe stehen im Ratgeber <a href="/ratgeber/serbien-dsgvo-drittland/">Entwickler in Serbien und die DSGVO</a>. Welche Modelle es am Markt gibt, vergleicht der Ratgeber <a href="/ratgeber/nearshore-modelle-vergleich/">Nearshore-Modelle im Vergleich</a>.</p>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap two">
+    <h2>Häufige Fragen</h2>
+    <div>
+      {faq.map(([q, a]) => <details class="q"><summary>{q}</summary><p>{a}</p></details>)}
+    </div>
+  </div></section>
+</Base>

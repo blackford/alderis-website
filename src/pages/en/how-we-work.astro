@@ -1,0 +1,63 @@
+---
+import Base from '../../layouts/Base.astro';
+const faq = [
+  ['Where is the development team based?', 'In Serbia. The developers work there through our partner company. Contract, project management and invoicing are with Arnold IT-Consulting GmbH in Germany.'],
+  ['Can I meet the developers before we start?', 'Yes. You receive the profiles of the proposed developers and talk to them before the start.'],
+  ['Which language do we work in?', 'The team works in English, including tickets, code and documentation. The project lead speaks German and English.'],
+  ['Who owns the source code?', 'The team works in your repository, so the code is with you from the beginning. Rights of use are set out in the contract.'],
+  ['What happens if a developer is unavailable?', 'The project lead arranges cover and onboarding. We make sure knowledge never sits with a single person.'],
+  ['Does the team work on site?', 'No. The work is done remotely. The project lead can visit you for a kick-off or a workshop.'],
+];
+const schema = [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
+---
+<Base lang="en" title="How we work: roles, reporting, contracts | Alderis"
+  description="How Alderis works: who is responsible for what, which reports you receive, which language we use, and what is agreed on contracts and data protection."
+  h1="How we work"
+  lede="You have one contact in Germany who knows your project and leads the team in Serbia. This page shows who is responsible for what, what you receive from us regularly and what the contract covers."
+  alt="/zusammenarbeit/" {schema}>
+  <section class="sec"><div class="wrap two">
+    <h2>Roles</h2>
+    <div class="flow">
+      <div class="scroll"><table class="stack">
+        <thead><tr><th>Role</th><th>Where</th><th>Responsible for</th></tr></thead>
+        <tbody>
+          <tr><th>Your product lead</th><td data-l="Where">with you</td><td data-l="Responsible for">goals, priorities, acceptance</td></tr>
+          <tr><th>Alderis project lead</th><td data-l="Where">Germany</td><td data-l="Responsible for">planning, assignment, quality, dates, contract</td></tr>
+          <tr><th>Development team</th><td data-l="Where">Serbia</td><td data-l="Responsible for">implementation, tests, code review</td></tr>
+        </tbody>
+      </table></div>
+      <p>The project lead is not a go-between. Your specialists and our developers talk to each other directly about the work itself. The project lead is responsible for scope, dates, staffing and money.</p>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap two">
+    <h2>What you receive regularly</h2>
+    <div class="flow">
+      <ul>
+        <li><strong>Every week</strong> a short status: what is done, what comes next, where something is stuck.</li>
+        <li><strong>Every month</strong> the timesheet with the invoice, broken down by task for Team Extension.</li>
+        <li><strong>Immediately</strong> a message when a date or the effort is at risk. Bad news comes early and with a proposal.</li>
+      </ul>
+      <p>Meetings run on your tool or on Microsoft Teams. Tickets and code stay in your systems.</p>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap two">
+    <h2>Contract and data protection</h2>
+    <div class="flow">
+      <ul>
+        <li>One contract with Arnold IT-Consulting GmbH under German law, for services by effort or for a project, depending on the model.</li>
+        <li>Confidentiality is agreed, including with every developer in the team.</li>
+        <li>Where personal data is involved, we conclude a data processing agreement. Serbia is a third country under the GDPR, so standard contractual clauses are added.</li>
+        <li>Development uses test data wherever possible. Access to production data is given only when you explicitly approve it.</li>
+      </ul>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap two">
+    <h2>Frequent questions</h2>
+    <div>
+      {faq.map(([q, a]) => <details class="q"><summary>{q}</summary><p>{a}</p></details>)}
+    </div>
+  </div></section>
+</Base>

@@ -1,0 +1,61 @@
+---
+import Base from '../../layouts/Base.astro';
+import { site } from '../../site';
+const schema = [{ '@type': 'Service', name: 'Project Delivery', serviceType: 'Software projects with responsibility for the result', provider: { '@id': `${site.url}/#unternehmen` }, areaServed: ['DE', 'AT', 'CH'], url: `${site.url}/en/project-delivery/`,
+  description: 'Alderis takes on a bounded software project from concept to handover, with a German project lead and a development team in Serbia.' }];
+---
+<Base lang="en" title="Project Delivery: software projects with a result | Alderis"
+  description="Alderis takes on your software project from concept to handover. German project lead, development team in Serbia, fixed price or stages when the scope is clear."
+  h1="Project Delivery"
+  lede="You hand over a clearly bounded project and get a result back. Alderis plans, develops, tests and hands over. You describe the goal, decide at fixed points and sign off."
+  alt="/project-delivery/" {schema}>
+  <section class="sec"><div class="wrap two">
+    <h2>Which projects are suitable</h2>
+    <div class="flow">
+      <p>Project Delivery fits when a project can be separated from your team’s day-to-day work:</p>
+      <ul>
+        <li>a new module or application next to the existing product</li>
+        <li>an interface between two systems</li>
+        <li>an internal application your team has no time for</li>
+        <li>replacing a legacy system in clearly cut parts</li>
+      </ul>
+      <p>If the work is closely interwoven with your team’s daily work, <a href="/en/team-extension/">Guided Team Extension</a> is usually the better route.</p>
+    </div>
+  </div></section>
+
+  <section class="sec dark"><div class="wrap">
+    <h2 class="head">How a project runs</h2>
+    <ol class="steps">
+      <li><h3>Clarification</h3><p>Together we work out the goal, scope and acceptance criteria. Whatever stays open is stated explicitly in the proposal.</p></li>
+      <li><h3>Proposal</h3><p>You receive scope, stages, dates and price in writing. A fixed price when the scope is clear, otherwise per stage.</p></li>
+      <li><h3>Delivery</h3><p>The team delivers working interim versions at short intervals. You see the progress and can correct early.</p></li>
+      <li><h3>Handover</h3><p>After acceptance we hand over source code and documentation and onboard your team.</p></li>
+    </ol>
+  </div></section>
+
+  <section class="sec"><div class="wrap two">
+    <h2>Fixed price or stages</h2>
+    <div class="flow">
+      <div class="scroll"><table class="stack">
+        <thead><tr><th>Billing</th><th>Fits when</th><th>Changes</th></tr></thead>
+        <tbody>
+          <tr><th>Fixed price</th><td data-l="Fits when">scope and acceptance criteria are settled before the start</td><td data-l="Changes">are assessed and agreed one by one</td></tr>
+          <tr><th>Stages</th><td data-l="Fits when">the goal is clear but the route still has open questions</td><td data-l="Changes">go into the planning of the next stage</td></tr>
+        </tbody>
+      </table></div>
+      <p>We do not offer a fixed price for an unclear project. It would either be set too high or lead to disputes about scope later. In such cases we begin with a short clarification stage.</p>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap two">
+    <h2>What you contribute</h2>
+    <div class="flow">
+      <ul>
+        <li>one person who answers domain questions and accepts interim results</li>
+        <li>access to the systems we connect to, or to test environments</li>
+        <li>test data without real personal data wherever possible</li>
+      </ul>
+      <p>After handover your team runs and maintains the application. If you want further support, we continue in the Team Extension model. Roles and reporting are described under <a href="/en/how-we-work/">How we work</a>.</p>
+    </div>
+  </div></section>
+</Base>

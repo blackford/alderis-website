@@ -1,0 +1,56 @@
+---
+import Base from '../../layouts/Base.astro';
+import { site } from '../../site';
+const schema = [{ '@type': 'Service', name: 'Guided Team Extension', serviceType: 'Software team extension', provider: { '@id': `${site.url}/#unternehmen` }, areaServed: ['DE', 'AT', 'CH'], url: `${site.url}/en/team-extension/`,
+  description: 'Developers in Serbia work on the client’s product. A German project lead assigns the work and is the single point of contact.' }];
+---
+<Base lang="en" title="Guided Team Extension: developers with a project lead | Alderis"
+  description="Developers in Serbia strengthen your software team. A German project lead assigns the work, checks quality and is your contact. Billed by effort."
+  h1="Guided Team Extension"
+  lede="Developers from our team work on your product. You decide what gets built. Our project lead makes sure the work is assigned, reviewed and finished on time. Billing is by effort."
+  alt="/team-extension/" {schema}>
+  <section class="sec"><div class="wrap two">
+    <h2>What “guided” means</h2>
+    <div class="flow">
+      <p>In a typical team extension you get developers and manage them yourself. That costs your people time and ties the external developers closely into your organisation.</p>
+      <p>With Alderis, a project lead comes with the team. The project lead takes up your priorities, assigns tasks, clears up questions and reviews results before they reach you. Product decisions stay with you.</p>
+      <div class="scroll"><table class="stack">
+        <thead><tr><th>Task</th><th>You</th><th>Alderis</th></tr></thead>
+        <tbody>
+          <tr><th>What gets built</th><td data-l="You">goals, requirements, order</td><td data-l="Alderis">questions, effort estimates</td></tr>
+          <tr><th>Who does what</th><td data-l="You">no individual instructions needed</td><td data-l="Alderis">assignment, cover, holiday planning</td></tr>
+          <tr><th>Quality</th><td data-l="You">acceptance by your rules</td><td data-l="Alderis">code review in the team before handover</td></tr>
+          <tr><th>Contract and billing</th><td data-l="You">one contract, one invoice a month</td><td data-l="Alderis">contracts with the developers, timesheet</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap two">
+    <h2>How the team works with you</h2>
+    <div class="flow">
+      <ul>
+        <li>The developers work in your repository and your ticket system. We bring our own tools only where you lack something.</li>
+        <li>They join your meetings where it helps the work. The team’s working language is English.</li>
+        <li>The team stays as stable as possible so that knowledge of your product is kept. If someone is unavailable, the project lead arranges cover and onboarding.</li>
+        <li>The team’s main technologies are .NET and C#, cloud applications on Azure and AWS, and web and mobile front ends. Ask us about other technologies.</li>
+      </ul>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap two">
+    <h2>One contract instead of many</h2>
+    <div class="flow">
+      <p>You engage Alderis as a company and sign no contracts with individual developers. The developers work in Serbia through our partner company there and are managed by our project lead.</p>
+      <p class="note">How an engagement is classified under German employment and social security law depends on the contract and on how it is carried out in practice. We cannot give an assurance on this. Please have your case reviewed by a specialist lawyer.</p>
+      <p>Serbia is outside the EU. Where personal data is involved, we conclude a data processing agreement and standard contractual clauses. Wherever possible the team works with test data only.</p>
+    </div>
+  </div></section>
+
+  <section class="sec pale"><div class="wrap two">
+    <h2>When Project Delivery fits better</h2>
+    <div class="flow">
+      <p>Team Extension needs someone on your side who sets priorities and accepts results on an ongoing basis. If you would rather hand over a project as a whole and agree a fixed result, <a href="/en/project-delivery/">Project Delivery</a> is the better route.</p>
+    </div>
+  </div></section>
+</Base>

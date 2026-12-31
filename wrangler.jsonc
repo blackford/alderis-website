@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "alderis-website",
+  "compatibility_date": "2026-12-01",
+  // Rein statische Seite, kein Worker-Code.
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  // Bis zum Livegang nur unter der workers.dev-Adresse erreichbar. Die Seiten tragen bis dahin noindex (site.live in src/site.ts).
+  // Zum Livegang: workers_dev auf false und die Route eintragen, siehe docs/golive.md.
+  "workers_dev": true,
+  "preview_urls": false
+  // "routes": [{ "pattern": "alderis.de/*", "zone_name": "alderis.de" }]
+}
