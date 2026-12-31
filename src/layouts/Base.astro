@@ -88,10 +88,7 @@ const cur = (h: string) => (path.startsWith(h) ? 'page' : undefined);
     <a class="skip" href="#inhalt">{t.skip}</a>
     <header class="kopf">
       <div class="wrap bar">
-        <a class="brand" href={t.home} aria-label={`Alderis, ${t.homeName}`}>
-          <svg viewBox="0 0 34 20" aria-hidden="true"><path d="M7 14 27 6" stroke="#111a24" stroke-width="2.4" stroke-linecap="round" /><circle cx="7" cy="14" r="5" fill="#111a24" /><circle cx="27" cy="6" r="5" fill="#8a6a3b" /></svg>
-          Alderis
-        </a>
+        <a class="brand" href={t.home} aria-label={`Alderis, ${t.homeName}`}>ALDERIS</a>
         <nav aria-label={t.mainNav}>
           <ul class="nav">
             {menu.map(([n, h]) => <li><a href={h} aria-current={cur(h)}>{n}</a></li>)}

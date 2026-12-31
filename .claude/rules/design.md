@@ -8,7 +8,7 @@ paths:
 # Gestaltung
 
 - Farben nur über die Variablen in `global.css`: kühles Weiß als Grundfläche, Dunkelblau für Text, Schaltflächen und dunkle Flächen, Bronze nur als kleiner Akzent (Linien, Aufzählungspunkte, Zeichen). Gedeckt und ruhig, keine kräftigen Farbflächen (Richard, 31.12.2026).
-- Zeichen: zwei Punkte mit einer Linie (zwei Standorte, eine Verbindung). Steht im Kopf, im Favicon und im Vorschaubild.
+- Kein Bildzeichen (Richard, 31.12.2026). Die Marke ist die Wortmarke ALDERIS in Versalien, Archivo breit, gesperrt. Favicon: weißes A auf Dunkelblau.
 - Schriften: Archivo (breit gesetzt) für Überschriften, Instrument Sans für Fließtext. Lokal über Fontsource.
 - Struktur entsteht durch Linien und Abstand. Keine Kartenraster mit Schatten, keine Verläufe, keine Einblendeffekte beim Scrollen.
 - Das Schaubild `Aufbau` ist das Leitbild der Startseite. Andere Seiten bleiben ohne Bild.
