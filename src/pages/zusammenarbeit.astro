@@ -5,7 +5,7 @@ const faq = [
   ['Kann ich die Entwickler vor dem Start kennenlernen?', 'Ja. Sie erhalten die Profile der vorgesehenen Entwickler und sprechen vor dem Start mit ihnen.'],
   ['In welcher Sprache wird gearbeitet?', 'Mit der Projektleitung sprechen Sie Deutsch. Im Team und in Tickets, Code und Dokumentation ist Englisch die Arbeitssprache.'],
   ['Wem gehört der Quellcode?', 'Das Team arbeitet in Ihrem Repository, der Code liegt also von Beginn an bei Ihnen. Die Nutzungsrechte regelt der Vertrag.'],
-  ['Was passiert, wenn ein Entwickler ausfällt?', 'Die Projektleitung organisiert Vertretung und Einarbeitung. Dafür achten wir darauf, dass Wissen nie bei einer einzelnen Person liegt.'],
+  ['Was passiert, wenn ein Entwickler ausfällt?', 'Die Projektleitung organisiert Vertretung und Einarbeitung. Deshalb achten wir darauf, dass Wissen nicht nur bei einer einzelnen Person liegt.'],
   ['Arbeitet das Team auch vor Ort?', 'Nein. Die Zusammenarbeit läuft aus der Ferne. Für einen Auftakt oder einen Workshop kann die Projektleitung zu Ihnen kommen.'],
 ];
 const schema = [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
@@ -26,7 +26,7 @@ const schema = [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type'
           <tr><th>Entwicklerteam</th><td data-l="Wo">Serbien</td><td data-l="Zuständig für">Umsetzung, Tests, Code-Review</td></tr>
         </tbody>
       </table></div>
-      <p>Die Projektleitung ist kein Vermittler zwischen Ihnen und dem Team. Ihre Fachleute und unsere Entwickler sprechen direkt miteinander, wenn es um die Sache geht. Die Projektleitung ist zuständig, wenn es um Umfang, Termine, Besetzung und Geld geht.</p>
+      <p>Ihre Fachleute und unsere Entwickler sprechen direkt miteinander, wenn es um die Sache geht. Die Projektleitung ist zuständig, wenn es um Umfang, Termine, Besetzung und Geld geht.</p>
     </div>
   </div></section>
 
@@ -36,7 +36,7 @@ const schema = [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type'
       <ul>
         <li><strong>Jede Woche</strong> einen kurzen Stand: was fertig ist, was als Nächstes kommt, wo etwas hakt.</li>
         <li><strong>Jeden Monat</strong> den Stundennachweis zur Rechnung, bei Team Extension aufgeschlüsselt nach Aufgaben.</li>
-        <li><strong>Sofort</strong> eine Meldung, wenn ein Termin oder der Aufwand gefährdet ist. Schlechte Nachrichten kommen früh und mit einem Vorschlag.</li>
+        <li><strong>Sofort</strong> eine Meldung, wenn ein Termin oder der Aufwand gefährdet ist, zusammen mit einem Vorschlag, wie es weitergeht.</li>
       </ul>
       <p>Besprochen wird über Ihr Werkzeug oder über Microsoft Teams. Tickets und Code bleiben in Ihren Systemen.</p>
     </div>

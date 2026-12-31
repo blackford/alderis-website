@@ -5,7 +5,7 @@ const faq = [
   ['Can I meet the developers before we start?', 'Yes. You receive the profiles of the proposed developers and talk to them before the start.'],
   ['Which language do we work in?', 'The team works in English, including tickets, code and documentation. The project lead speaks German and English.'],
   ['Who owns the source code?', 'The team works in your repository, so the code is with you from the beginning. Rights of use are set out in the contract.'],
-  ['What happens if a developer is unavailable?', 'The project lead arranges cover and onboarding. We make sure knowledge never sits with a single person.'],
+  ['What happens if a developer is unavailable?', 'The project lead arranges cover and onboarding. For that reason we make sure knowledge does not sit with one person alone.'],
   ['Does the team work on site?', 'No. The work is done remotely. The project lead can visit you for a kick-off or a workshop.'],
 ];
 const schema = [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
@@ -26,7 +26,7 @@ const schema = [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type'
           <tr><th>Development team</th><td data-l="Where">Serbia</td><td data-l="Responsible for">implementation, tests, code review</td></tr>
         </tbody>
       </table></div>
-      <p>The project lead is not a go-between. Your specialists and our developers talk to each other directly about the work itself. The project lead is responsible for scope, dates, staffing and money.</p>
+      <p>Your specialists and our developers talk to each other directly about the work itself. The project lead is responsible for scope, dates, staffing and money.</p>
     </div>
   </div></section>
 
@@ -36,7 +36,7 @@ const schema = [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type'
       <ul>
         <li><strong>Every week</strong> a short status: what is done, what comes next, where something is stuck.</li>
         <li><strong>Every month</strong> the timesheet with the invoice, broken down by task for Team Extension.</li>
-        <li><strong>Immediately</strong> a message when a date or the effort is at risk. Bad news comes early and with a proposal.</li>
+        <li><strong>Immediately</strong> a message when a date or the effort is at risk, together with a proposal for how to continue.</li>
       </ul>
       <p>Meetings run on your tool or on Microsoft Teams. Tickets and code stay in your systems.</p>
     </div>
