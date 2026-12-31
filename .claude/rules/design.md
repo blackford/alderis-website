@@ -7,7 +7,7 @@ paths:
 
 # Gestaltung
 
-- Farben nur über die Variablen in `global.css`: Papierton als Grundfläche, dunkles Grün für Text und dunkle Flächen, Erlenrot für Aktionen und einen Akzent je Ansicht.
+- Farben nur über die Variablen in `global.css`: kühles Weiß als Grundfläche, Dunkelblau für Text, Schaltflächen und dunkle Flächen, Bronze nur als kleiner Akzent (Linien, Aufzählungspunkte, Zeichen). Gedeckt und ruhig, keine kräftigen Farbflächen (Richard, 31.12.2026).
 - Zeichen: zwei Punkte mit einer Linie (zwei Standorte, eine Verbindung). Steht im Kopf, im Favicon und im Vorschaubild.
 - Schriften: Archivo (breit gesetzt) für Überschriften, Instrument Sans für Fließtext. Lokal über Fontsource.
 - Struktur entsteht durch Linien und Abstand. Keine Kartenraster mit Schatten, keine Verläufe, keine Einblendeffekte beim Scrollen.
