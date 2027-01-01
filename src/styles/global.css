@@ -62,14 +62,19 @@ a:hover{text-decoration-thickness:2px}
 .crumb a{color:var(--soft)}
 
 /* Startseite */
-.hero{padding:clamp(40px,7vw,96px) 0 clamp(48px,7vw,96px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:40px clamp(32px,5vw,72px);align-items:center}
-.hero h1 span{display:block}
-.hero h1 span+span{color:#4a607c}
-.hero .lede{font-size:1.25rem;line-height:1.5;max-width:54ch;margin-top:26px;color:#303b47}
-.hero .act{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin-top:34px}
+.hero{background:#13233a url(/hero.svg) 62% 50%/cover no-repeat;color:#fff;position:relative}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#13233a 0%,rgba(19,35,58,.82) 34%,rgba(19,35,58,0) 62%)}
+.hero .wrap{position:relative;min-height:clamp(440px,66vh,640px);display:flex;flex-direction:column;justify-content:center;padding-block:clamp(56px,9vw,110px)}
+.hero h1{max-width:13ch;font-size:clamp(2.5rem,6.2vw,4.8rem)}
+.hero .act{margin-top:38px}
+.hero .btn{background:#fff;color:var(--ink)}
+.hero .btn:hover{background:var(--pale)}
+.hero :focus-visible{outline-color:#fff}
+@media(max-width:700px){.hero{background-position:74% 50%}.hero::before{background:rgba(19,35,58,.62)}}
+.start{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:40px clamp(32px,6vw,88px);align-items:center}
+.start .lede{font-size:1.3rem;line-height:1.5;max-width:52ch;color:#303b47}
 .bild{width:100%;height:auto;display:block}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.start{grid-template-columns:minmax(0,1fr)}}
 
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
 .facts>div{padding:22px 24px 6px 0;border-right:1px solid var(--line);padding-left:24px}
@@ -95,7 +100,7 @@ a:hover{text-decoration-thickness:2px}
 .sec+.sec:not(.pale):not(.dark){padding-top:0}
 .pale+.sec:not(.pale):not(.dark),.dark+.sec:not(.pale):not(.dark),.hero+.sec{padding-top:var(--gap)!important}
 .dark+.close{border-top:0}
-.hero+.sec{padding-top:0!important}
+
 .pale{background:var(--pale)}
 .dark{background:var(--forest);color:#f1f2f3}
 .dark a:not(.btn){color:#fff}
